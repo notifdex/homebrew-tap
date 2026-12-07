@@ -1,6 +1,6 @@
 cask "notifdex" do
-  version "0.3.2"
-  sha256 "1fe113a141577d11fdf5f04a2b8e56c7c0d305547baf1d5287cd5c921ce88702"
+  version "0.4.0"
+  sha256 "172d5df60a61324788b6b2594d364e1a8c1cc15827651a8a5af0689eff18e37b"
 
   url "https://github.com/notifdex/notifdex/releases/download/v#{version}/Notifdex-#{version}-macOS-universal.zip"
   name "Notifdex"
@@ -10,6 +10,8 @@ cask "notifdex" do
   depends_on macos: :sonoma
 
   app "Notifdex.app"
+  binary "#{appdir}/Notifdex.app/Contents/Helpers/notifdex"
+  binary "#{appdir}/Notifdex.app/Contents/Helpers/notifdex-mcp"
 
   uninstall quit: "com.notifdex.mac"
 
