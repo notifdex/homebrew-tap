@@ -1,6 +1,6 @@
 cask "notifdex" do
-  version "0.7.1"
-  sha256 "6382476d70d88cff522ca70c22c3a209dc327737a783c18ecda1decf90936f3f"
+  version "0.7.2"
+  sha256 "d529bf3e1f8210a119945f3247116fce8d0c9f20a9f989fc2c021a54f6aad5f7"
 
   url "https://github.com/notifdex/notifdex/releases/download/v#{version}/Notifdex-#{version}-macOS-universal.zip"
   name "Notifdex"
